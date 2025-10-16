@@ -1,0 +1,11 @@
+# started on Thu Oct 16 13:34:51 2025
+
+
+ Performance counter stats for process id '586372':
+
+     4120825296631      cycles                           #    1.398 GHz                       
+     7156060629316      instructions                     #    1.74  insn per cycle            
+        2947852.49 msec task-clock                       #    2.945 CPUs utilized             
+
+    1001.055571662 seconds time elapsed
+
